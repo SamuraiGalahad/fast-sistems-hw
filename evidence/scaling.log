@@ -1,0 +1,394 @@
+2026-12-27T11:05:13Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 5%/70%   2         5         2          106s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           106s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   2m           5Mi             
+pulse-699fbb7478-mnz2l   4m           3Mi             
+2026-12-27T11:05:23Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 5%/70%   2         5         2          117s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           117s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   2m           5Mi             
+pulse-699fbb7478-mnz2l   4m           3Mi             
+2026-12-27T11:05:34Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 6%/70%   2         5         2          2m7s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           2m7s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   2m           5Mi             
+pulse-699fbb7478-mnz2l   3m           7Mi             
+2026-12-27T11:05:44Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 132%/70%   2         5         2          2m17s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           2m17s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   44m          8Mi             
+pulse-699fbb7478-mnz2l   62m          8Mi             
+2026-12-27T11:05:54Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 132%/70%   2         5         2          2m27s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           2m27s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   44m          8Mi             
+pulse-699fbb7478-mnz2l   62m          8Mi             
+2026-12-27T11:06:04Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 152%/70%   2         5         3          2m37s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           2m37s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   61m          9Mi             
+pulse-699fbb7478-cvg5f   29m          8Mi             
+pulse-699fbb7478-mnz2l   61m          9Mi             
+2026-12-27T11:06:14Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 112%/70%   2         5         3          2m47s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           2m47s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   48m          8Mi             
+pulse-699fbb7478-cvg5f   43m          8Mi             
+pulse-699fbb7478-mnz2l   44m          10Mi            
+2026-12-27T11:06:24Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 112%/70%   2         5         3          2m57s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           2m58s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   48m          8Mi             
+pulse-699fbb7478-cvg5f   43m          8Mi             
+pulse-699fbb7478-mnz2l   44m          10Mi            
+2026-12-27T11:06:35Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 100%/70%   2         5         4          3m8s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           3m8s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   43m          9Mi             
+pulse-699fbb7478-cvg5f   37m          7Mi             
+pulse-699fbb7478-mnz2l   41m          8Mi             
+pulse-699fbb7478-q7gtn   24m          10Mi            
+2026-12-27T11:06:45Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 85%/70%   2         5         4          3m18s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           3m18s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   35m          8Mi             
+pulse-699fbb7478-cvg5f   33m          7Mi             
+pulse-699fbb7478-mnz2l   33m          8Mi             
+pulse-699fbb7478-q7gtn   35m          9Mi             
+2026-12-27T11:06:55Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 85%/70%   2         5         4          3m28s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           3m28s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   35m          8Mi             
+pulse-699fbb7478-cvg5f   33m          7Mi             
+pulse-699fbb7478-mnz2l   33m          8Mi             
+pulse-699fbb7478-q7gtn   35m          9Mi             
+2026-12-27T11:07:05Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 78%/70%   2         5         5          3m38s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           3m38s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   32m          8Mi             
+pulse-699fbb7478-86ldq   20m          10Mi            
+pulse-699fbb7478-cvg5f   31m          9Mi             
+pulse-699fbb7478-mnz2l   30m          8Mi             
+pulse-699fbb7478-q7gtn   32m          8Mi             
+2026-12-27T11:07:15Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          3m48s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           3m48s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          9Mi             
+pulse-699fbb7478-86ldq   26m          11Mi            
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   27m          9Mi             
+2026-12-27T11:07:25Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          3m58s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           3m58s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   26m          6Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   27m          9Mi             
+2026-12-27T11:07:35Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          4m8s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m8s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   26m          6Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   27m          9Mi             
+2026-12-27T11:07:46Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         5          4m19s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m19s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          9Mi             
+pulse-699fbb7478-86ldq   26m          8Mi             
+pulse-699fbb7478-cvg5f   25m          7Mi             
+pulse-699fbb7478-mnz2l   26m          9Mi             
+pulse-699fbb7478-q7gtn   25m          8Mi             
+2026-12-27T11:07:56Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         5          4m29s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m29s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          7Mi             
+pulse-699fbb7478-86ldq   25m          7Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   26m          8Mi             
+pulse-699fbb7478-q7gtn   29m          8Mi             
+2026-12-27T11:08:06Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          4m39s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m39s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          7Mi             
+pulse-699fbb7478-86ldq   25m          7Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   26m          8Mi             
+pulse-699fbb7478-q7gtn   29m          8Mi             
+2026-12-27T11:08:16Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         5          4m49s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m49s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          7Mi             
+pulse-699fbb7478-86ldq   25m          8Mi             
+pulse-699fbb7478-cvg5f   25m          8Mi             
+pulse-699fbb7478-mnz2l   25m          8Mi             
+pulse-699fbb7478-q7gtn   26m          8Mi             
+2026-12-27T11:08:26Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         5          4m59s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           4m59s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   26m          8Mi             
+pulse-699fbb7478-86ldq   25m          7Mi             
+pulse-699fbb7478-cvg5f   26m          8Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   25m          7Mi             
+2026-12-27T11:08:36Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         5          5m9s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           5m9s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   26m          8Mi             
+pulse-699fbb7478-86ldq   25m          7Mi             
+pulse-699fbb7478-cvg5f   26m          8Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   25m          7Mi             
+2026-12-27T11:08:46Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          5m19s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           5m19s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   26m          8Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   27m          8Mi             
+2026-12-27T11:08:57Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 67%/70%   2         5         5          5m30s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           5m30s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   27m          8Mi             
+pulse-699fbb7478-cvg5f   26m          7Mi             
+pulse-699fbb7478-mnz2l   26m          7Mi             
+pulse-699fbb7478-q7gtn   26m          8Mi             
+2026-12-27T11:09:07Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          5m40s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           5m40s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   27m          8Mi             
+pulse-699fbb7478-cvg5f   26m          7Mi             
+pulse-699fbb7478-mnz2l   26m          7Mi             
+pulse-699fbb7478-q7gtn   26m          8Mi             
+2026-12-27T11:09:17Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          5m50s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           5m50s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          9Mi             
+pulse-699fbb7478-86ldq   27m          8Mi             
+pulse-699fbb7478-cvg5f   26m          8Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   26m          8Mi             
+2026-12-27T11:09:27Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          6m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          9Mi             
+pulse-699fbb7478-86ldq   26m          7Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   26m          9Mi             
+2026-12-27T11:09:37Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          6m10s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m10s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          9Mi             
+pulse-699fbb7478-86ldq   26m          7Mi             
+pulse-699fbb7478-cvg5f   27m          7Mi             
+pulse-699fbb7478-mnz2l   27m          8Mi             
+pulse-699fbb7478-q7gtn   26m          9Mi             
+2026-12-27T11:09:47Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          6m20s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m20s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   26m          9Mi             
+pulse-699fbb7478-86ldq   26m          7Mi             
+pulse-699fbb7478-cvg5f   27m          8Mi             
+pulse-699fbb7478-mnz2l   27m          9Mi             
+pulse-699fbb7478-q7gtn   27m          9Mi             
+2026-12-27T11:09:57Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          6m30s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m30s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   25m          8Mi             
+pulse-699fbb7478-86ldq   26m          7Mi             
+pulse-699fbb7478-cvg5f   27m          8Mi             
+pulse-699fbb7478-mnz2l   27m          9Mi             
+pulse-699fbb7478-q7gtn   25m          8Mi             
+2026-12-27T11:10:08Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 65%/70%   2         5         5          6m41s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m41s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   25m          8Mi             
+pulse-699fbb7478-86ldq   26m          7Mi             
+pulse-699fbb7478-cvg5f   27m          8Mi             
+pulse-699fbb7478-mnz2l   27m          9Mi             
+pulse-699fbb7478-q7gtn   25m          8Mi             
+2026-12-27T11:10:18Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          6m51s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           6m51s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   27m          8Mi             
+pulse-699fbb7478-86ldq   26m          8Mi             
+pulse-699fbb7478-cvg5f   27m          8Mi             
+pulse-699fbb7478-mnz2l   27m          9Mi             
+pulse-699fbb7478-q7gtn   26m          7Mi             
+2026-12-27T11:10:28Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 66%/70%   2         5         5          7m1s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m1s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   31m          8Mi             
+pulse-699fbb7478-86ldq   26m          8Mi             
+pulse-699fbb7478-cvg5f   26m          8Mi             
+pulse-699fbb7478-mnz2l   31m          11Mi            
+pulse-699fbb7478-q7gtn   31m          8Mi             
+2026-12-27T11:10:38Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 72%/70%   2         5         5          7m11s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m11s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   31m          8Mi             
+pulse-699fbb7478-86ldq   26m          8Mi             
+pulse-699fbb7478-cvg5f   26m          8Mi             
+pulse-699fbb7478-mnz2l   31m          11Mi            
+pulse-699fbb7478-q7gtn   31m          8Mi             
+2026-12-27T11:10:48Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 88%/70%   2         5         5          7m21s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m21s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   36m          9Mi             
+pulse-699fbb7478-86ldq   33m          8Mi             
+pulse-699fbb7478-cvg5f   35m          8Mi             
+pulse-699fbb7478-mnz2l   37m          9Mi             
+pulse-699fbb7478-q7gtn   36m          8Mi             
+2026-12-27T11:10:58Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 89%/70%   2         5         5          7m31s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m31s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   36m          9Mi             
+pulse-699fbb7478-86ldq   35m          8Mi             
+pulse-699fbb7478-cvg5f   35m          9Mi             
+pulse-699fbb7478-mnz2l   36m          9Mi             
+pulse-699fbb7478-q7gtn   36m          8Mi             
+2026-12-27T11:11:08Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 89%/70%   2         5         5          7m41s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m41s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   36m          9Mi             
+pulse-699fbb7478-86ldq   35m          8Mi             
+pulse-699fbb7478-cvg5f   35m          9Mi             
+pulse-699fbb7478-mnz2l   36m          9Mi             
+pulse-699fbb7478-q7gtn   36m          8Mi             
+2026-12-27T11:11:19Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 89%/70%   2         5         5          7m52s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           7m52s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   37m          9Mi             
+pulse-699fbb7478-86ldq   36m          7Mi             
+pulse-699fbb7478-cvg5f   35m          9Mi             
+pulse-699fbb7478-mnz2l   36m          8Mi             
+pulse-699fbb7478-q7gtn   35m          9Mi             
+2026-12-27T11:11:29Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 62%/70%   2         5         5          8m2s
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   5/5     5            5           8m2s
+NAME                     CPU(cores)   MEMORY(bytes)   
+pulse-699fbb7478-6fmkf   19m          8Mi             
+pulse-699fbb7478-86ldq   36m          7Mi             
+pulse-699fbb7478-cvg5f   35m          9Mi             
+pulse-699fbb7478-mnz2l   21m          8Mi             
+pulse-699fbb7478-q7gtn   13m          9Mi             

@@ -1,0 +1,88 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: pulse-settings}
+data:
+  REDIS_ADDR: "cache-redis-master:6379"
+  LISTEN: ":8080"
+  GOMAXPROCS: "2"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: pulse}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: pulse}
+  template:
+    metadata:
+      labels: {app: pulse}
+    spec:
+      automountServiceAccountToken: false
+      terminationGracePeriodSeconds: 15
+      containers:
+        - name: pulse
+          image: pulse-lab:v2
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef: {name: pulse-settings}
+          ports:
+            - {name: http, containerPort: 8080}
+          resources:
+            requests: {cpu: 40m, memory: 24Mi}
+            limits: {cpu: 500m, memory: 128Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            capabilities: {drop: ["ALL"]}
+          readinessProbe:
+            httpGet: {path: /readyz, port: http}
+            periodSeconds: 3
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata: {name: pulse}
+spec:
+  selector: {app: pulse}
+  ports:
+    - {port: 80, targetPort: http}
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: {name: pulse}
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          - path: /analyze
+            pathType: Exact
+            backend:
+              service: {name: pulse, port: {number: 80}}
+          - path: /metrics
+            pathType: Exact
+            backend:
+              service: {name: pulse, port: {number: 80}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: pulse}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: pulse}
+  minReplicas: 2
+  maxReplicas: 5
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: {type: Utilization, averageUtilization: 70}
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies:
+        - {type: Pods, value: 1, periodSeconds: 30}
+    scaleDown:
+      stabilizationWindowSeconds: 90

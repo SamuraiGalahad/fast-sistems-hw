@@ -1,0 +1,12 @@
+NAME                                             READY   STATUS    RESTARTS   AGE
+cache-redis-master-7fd9d64bc5-b2zlc              1/1     Running   0          8m3s
+edge-ingress-nginx-controller-556757b957-hfd6l   1/1     Running   0          8m4s
+grafana-7698b4749-pfnn5                          1/1     Running   0          6m7s
+mon-alertmanager-0                               1/1     Running   0          8m3s
+mon-kube-state-metrics-8648cf866b-65szj          1/1     Running   0          8m3s
+mon-prometheus-server-bdd98658d-mtp99            1/1     Running   0          8m3s
+pulse-699fbb7478-6fmkf                           1/1     Running   0          5m31s
+pulse-699fbb7478-86ldq                           1/1     Running   0          3m30s
+pulse-699fbb7478-cvg5f                           1/1     Running   0          4m30s
+pulse-699fbb7478-mnz2l                           1/1     Running   0          5m28s
+pulse-699fbb7478-q7gtn                           1/1     Running   0          4m

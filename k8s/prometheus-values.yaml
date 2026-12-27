@@ -1,0 +1,62 @@
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false
+configmapReload:
+  prometheus:
+    enabled: false
+server:
+  image:
+    repository: prom/prometheus
+    tag: v3.3.0
+  persistentVolume:
+    enabled: false
+  retention: 6h
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+alertmanager:
+  enabled: true
+  image:
+    repository: prom/alertmanager
+    tag: v0.28.1
+  persistence:
+    enabled: false
+  config:
+    route:
+      receiver: local
+      group_wait: 5s
+      group_interval: 30s
+      repeat_interval: 1h
+    receivers:
+      - name: local
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: pulse
+        rules:
+          - alert: PulseAnomalyBurst
+            expr: sum(increase(pulse_anomalies_total[1m])) > 5
+            labels: {severity: warning}
+            annotations:
+              summary: "More than five anomalies per minute"
+  prometheus.yml:
+    scrape_configs:
+      - job_name: pulse
+        kubernetes_sd_configs:
+          - role: pod
+            namespaces:
+              names: [pulse]
+        relabel_configs:
+          - source_labels: [__meta_kubernetes_pod_label_app]
+            regex: pulse
+            action: keep
+          - source_labels: [__meta_kubernetes_pod_name]
+            target_label: pod
+      - job_name: kube-state
+        static_configs:
+          - targets: ["mon-kube-state-metrics:8080"]
+      - job_name: prometheus
+        static_configs:
+          - targets: ["localhost:9090"]

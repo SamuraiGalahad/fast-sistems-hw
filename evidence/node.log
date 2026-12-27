@@ -1,0 +1,2 @@
+NAME                      STATUS   ROLES           AGE     VERSION
+pulse-lab-control-plane   Ready    control-plane   5m45s   v1.32.2

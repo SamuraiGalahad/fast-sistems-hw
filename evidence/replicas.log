@@ -1,0 +1,6 @@
+NAME                     READY   STATUS    RESTARTS   AGE
+pulse-699fbb7478-6fmkf   1/1     Running   0          3m15s
+pulse-699fbb7478-86ldq   1/1     Running   0          74s
+pulse-699fbb7478-cvg5f   1/1     Running   0          2m14s
+pulse-699fbb7478-mnz2l   1/1     Running   0          3m12s
+pulse-699fbb7478-q7gtn   1/1     Running   0          104s

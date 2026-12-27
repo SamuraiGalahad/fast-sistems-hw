@@ -1,0 +1,11 @@
+2026/12/27 11:59:39 GET http://127.0.0.1:18080/analyze?cache={on,off} reference={"forecast_rps":501,"samples":50,"sigma":0}, rate=500
+2026/12/27 11:59:39 probe on status=200 cache=MISS source=compute equal=true
+2026/12/27 11:59:39 probe on status=200 cache=HIT source=redis equal=true
+2026/12/27 11:59:39 probe redis status=200 cache=HIT source=redis equal=true
+2026/12/27 11:59:39 probe off status=200 cache=MISS source=bypass equal=true
+2026/12/27 11:59:39 start warmup 2026-12-27T11:59:39.303518Z
+2026/12/27 11:59:45 finish warmup requests=3000 elapsed=5.9990
+2026/12/27 11:59:45 start mixed 2026-12-27T11:59:45.309073Z
+2026/12/27 12:01:15 finish mixed requests=45000 elapsed=89.9988
+2026/12/27 12:01:15 start separate 2026-12-27T12:01:15.337698Z
+2026/12/27 12:03:03 finish separate requests=54000 elapsed=107.9989

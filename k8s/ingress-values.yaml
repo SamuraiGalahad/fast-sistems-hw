@@ -1,0 +1,16 @@
+controller:
+  image:
+    digest: ""
+  admissionWebhooks:
+    enabled: false
+  service:
+    type: NodePort
+    nodePorts:
+      http: 30080
+  config:
+    access-log: "false"
+    disable-access-log: "true"
+  resources:
+    requests:
+      cpu: 50m
+      memory: 90Mi

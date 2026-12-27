@@ -1,0 +1,16 @@
+goos: darwin
+goarch: arm64
+pkg: example.org/pulse/cmd/service
+cpu: Apple M1 Pro
+BenchmarkForecast/off-10         	   10000	     86362 ns/op	    4659 B/op	     102 allocs/op
+BenchmarkForecast/off-10         	   10000	     82517 ns/op	    4658 B/op	     102 allocs/op
+BenchmarkForecast/off-10         	   10000	     81523 ns/op	    4658 B/op	     102 allocs/op
+BenchmarkForecast/off-10         	   10000	     80910 ns/op	    4658 B/op	     102 allocs/op
+BenchmarkForecast/off-10         	   10000	     81740 ns/op	    4659 B/op	     102 allocs/op
+BenchmarkForecast/on-10          	   10000	     25415 ns/op	    1720 B/op	      20 allocs/op
+BenchmarkForecast/on-10          	   10000	     25116 ns/op	    1720 B/op	      20 allocs/op
+BenchmarkForecast/on-10          	   10000	     25323 ns/op	    1720 B/op	      20 allocs/op
+BenchmarkForecast/on-10          	   10000	     25256 ns/op	    1720 B/op	      20 allocs/op
+BenchmarkForecast/on-10          	   10000	     21575 ns/op	    1720 B/op	      20 allocs/op
+PASS
+ok  	example.org/pulse/cmd/service	5.666s

@@ -1,0 +1,10 @@
+NAME                                        REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 2%/70%   2         5         2          11m
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/cache-redis-master              1/1     1            1           12m
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           12m
+deployment.apps/grafana                         1/1     1            1           10m
+deployment.apps/mon-kube-state-metrics          1/1     1            1           12m
+deployment.apps/mon-prometheus-server           1/1     1            1           12m
+deployment.apps/pulse                           2/2     2            2           11m

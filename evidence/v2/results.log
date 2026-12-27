@@ -1,0 +1,18 @@
+mixed   500 RPS   45000 GET   HTTP 200   identical JSON
+mode        mean       p50       p95       p99   (ms)
+off        1.1617    0.8848    3.1660    5.6024
+redis      1.0444    0.7843    2.8133    5.2246
+on         0.9499    0.6945    2.6637    5.1065
+Go + Redis responses: {'go': 13976, 'redis': 1023, 'compute': 1}
+vs off    mean reduction 18.24%  95% CI [16.43, 19.97]
+vs redis  mean reduction 9.05%  95% CI [7.26, 10.74]
+
+separate   500 RPS   54000 GET   HTTP 200   identical JSON
+mode        mean       p50       p95       p99   (ms)
+off        1.0235    0.7980    2.4063    5.2033
+redis      1.1091    0.8242    2.9522    5.7360
+on         1.0615    0.7548    3.1008    5.7340
+Go + Redis responses: {'go': 17413, 'redis': 586, 'compute': 1}
+vs off    mean reduction -3.71%  95% CI [-12.26, 4.93]
+vs redis  mean reduction 4.30%  95% CI [-2.66, 11.67]
+

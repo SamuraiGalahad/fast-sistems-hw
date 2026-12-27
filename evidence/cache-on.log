@@ -1,0 +1,8 @@
+UTC 2026-12-27T11:12:01Z  target=500 RPS  duration=10s  GET=true
+requests=5000  status=map[200:5000]  elapsed=9.999s
+success=100.0000%  successful RPS=500.05
+latency ms: mean=1.000  p50=0.722  p95=2.647  p99=5.374  max=13.757
+UTC 2026-12-27T11:12:11Z  target=500 RPS  duration=10s  GET=true
+requests=5000  status=map[200:5000]  elapsed=9.999s
+success=100.0000%  successful RPS=500.04
+latency ms: mean=1.063  p50=0.735  p95=2.970  p99=5.592  max=13.665

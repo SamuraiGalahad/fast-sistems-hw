@@ -1,0 +1,4 @@
+UTC 2026-12-27T11:03:35Z  target=500 RPS  duration=42s  GET=false
+requests=21000  status=map[200:21000]  elapsed=42.006s
+success=100.0000%  successful RPS=499.93
+latency ms: mean=1.078  p50=0.739  p95=2.757  p99=6.569  max=46.819

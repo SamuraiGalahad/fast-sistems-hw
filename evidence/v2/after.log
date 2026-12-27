@@ -1,0 +1,25 @@
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/cache-redis-master              1/1     1            1           61m
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           61m
+deployment.apps/grafana                         1/1     1            1           59m
+deployment.apps/mon-kube-state-metrics          1/1     1            1           61m
+deployment.apps/mon-prometheus-server           1/1     1            1           61m
+deployment.apps/pulse                           4/4     4            4           59m
+
+NAME                                                 READY   STATUS    RESTARTS   AGE
+pod/cache-redis-master-7fd9d64bc5-b2zlc              1/1     Running   0          61m
+pod/edge-ingress-nginx-controller-556757b957-hfd6l   1/1     Running   0          61m
+pod/grafana-7698b4749-pfnn5                          1/1     Running   0          59m
+pod/mon-alertmanager-0                               1/1     Running   0          61m
+pod/mon-kube-state-metrics-8648cf866b-65szj          1/1     Running   0          61m
+pod/mon-prometheus-server-bdd98658d-mtp99            1/1     Running   0          61m
+pod/pulse-d496c5bb9-7f2cr                            1/1     Running   0          4m25s
+pod/pulse-d496c5bb9-ggkvv                            1/1     Running   0          4m24s
+pod/pulse-d496c5bb9-p5d2r                            1/1     Running   0          2m23s
+pod/pulse-d496c5bb9-z4j4z                            1/1     Running   0          3m8s
+
+NAME                              CLASS   HOSTS   ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/pulse   nginx   *       10.96.220.85   80      59m
+
+NAME                                        REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 64%/70%   2         5         4          59m

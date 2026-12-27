@@ -1,0 +1,105 @@
+2026-12-27T11:59:39Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 3%/70%   2         5         2          56m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           56m
+2026-12-27T11:59:49Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 5%/70%   2         5         2          56m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           56m
+2026-12-27T11:59:59Z
+NAME    REFERENCE          TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 5%/70%   2         5         2          56m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   2/2     2            2           56m
+2026-12-27T12:00:09Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 83%/70%   2         5         2          56m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           56m
+2026-12-27T12:00:19Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 116%/70%   2         5         3          56m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           56m
+2026-12-27T12:00:29Z
+NAME    REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 116%/70%   2         5         3          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           57m
+2026-12-27T12:00:39Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 92%/70%   2         5         3          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   3/3     3            3           57m
+2026-12-27T12:00:49Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 90%/70%   2         5         3          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           57m
+2026-12-27T12:00:59Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 90%/70%   2         5         3          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           57m
+2026-12-27T12:01:10Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 88%/70%   2         5         4          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           57m
+2026-12-27T12:01:20Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 75%/70%   2         5         4          57m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           57m
+2026-12-27T12:01:30Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 75%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:01:40Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 68%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:01:50Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 65%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:02:00Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 65%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:02:10Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:02:20Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 68%/70%   2         5         4          58m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           58m
+2026-12-27T12:02:30Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 68%/70%   2         5         4          59m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           59m
+2026-12-27T12:02:40Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 64%/70%   2         5         4          59m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           59m
+2026-12-27T12:02:51Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 63%/70%   2         5         4          59m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           59m
+2026-12-27T12:03:01Z
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 63%/70%   2         5         4          59m
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+pulse   4/4     4            4           59m

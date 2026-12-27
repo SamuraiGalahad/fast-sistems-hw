@@ -1,0 +1,3 @@
+maxmemory-policy
+allkeys-lru
+50

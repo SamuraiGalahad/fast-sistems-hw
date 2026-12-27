@@ -1,0 +1,6 @@
+Before POST {'forecast_rps': 501, 'samples': 50, 'sigma': 0}
+Warm: Counter({'go': 36, 'redis': 3, 'compute': 1})
+POST rps=701 {'samples': 50, 'forecast_rps': 501, 'sigma': 0, 'anomaly': True, 'ready': True}
+100 reads after POST: Counter({(505, 'go'): 96, (505, 'redis'): 3, (505, 'compute'): 1})
+First correct response ms: 0.847
+Restored original forecast: {'forecast_rps': 501, 'samples': 50, 'sigma': 0}
